@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "draft-canvas",
+  "displayName": "Draft Canvas",
+  "version": "0.1.20",
+  "description": "Edit drafts, view voice-over shot lists, send selection rewrites, and review versions alongside an Antigravity conversation.",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Draft Canvas</title>
+    <style>
+      :root { color-scheme: light dark; }
+      html, body, #root, #root > main { margin: 0; height: 100%; }
+      body { font-family: system-ui, sans-serif; background: light-dark(#faf8f5, #17161a); }
+      #root > main { display: flex; flex-direction: column; overflow-y: auto; }
+      #root > main > .dc-root { flex: 1; }
+      main.dark { color-scheme: dark; }
+      .send-error { flex: none; margin: 8px 12px; padding: 8px; border: 1px solid #bb635c; border-radius: 6px; font-size: 13px; overflow-wrap: anywhere; }
+      .send-error button { margin: 6px 8px 0 0; }
+      .send-error textarea { box-sizing: border-box; width: 100%; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- PANEL_SCRIPT -->
+  </body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "name": "draft-canvas-antigravity",
+  "version": "0.1.20",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Draft Canvas for Antigravity Desktop",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/ui",
+    "packages/hosts/antigravity"
+  ],
+  "scripts": {
+    "typecheck": "tsc -b",
+    "test": "npm run test --workspaces --if-present",
+    "build": "tsc -b",
+    "package:agy": "node scripts/package-antigravity.mjs",
+    "verify:server": "node scripts/verify-server.mjs",
+    "install:local": "node scripts/install-local.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4"
+  }
+}
