@@ -2,6 +2,19 @@
 
 Draft Canvas 是 Google Antigravity 桌面端的写稿侧栏。让 AI 发布全文，在侧栏直接手改或选中一段加改写要求，再把改动发回同一对话。AI 用同一个稿件 ID 发布全文时，面板会增加一版，可以翻页、对比和逐段审阅。
 
+[下载插件包 (v0.1.20)](https://github.com/chenzhao1221/draft-canvas-antigravity/releases/tag/v0.1.20) · [安装步骤](#安装) · [Draft Canvas 项目主页](https://github.com/chenzhao1221/draft-canvas)
+
+![Draft Canvas 面板改稿与框选批注](docs/screenshots/edit-and-comment.png)
+
+<details>
+<summary>查看更多截图：逐段审阅对比 &amp; 口播分镜卡片</summary>
+
+![逐段审阅新旧版本差异](docs/screenshots/hunk-review.png)
+
+![口播分镜卡片视图](docs/screenshots/shot-list.png)
+
+</details>
+
 口播分镜支持镜头卡片和 Markdown 源码两种视图。AI 用 `shot-list` 技能发布分镜，用户可以点单元格加批注，或切到源码编辑。面板可切换蓝白、纸质和夜间主题，也可开启声音反馈。
 
 需要 **Antigravity App 2.34.0+** 和 Node.js 20+。本项目的面板面向 Antigravity App（MCP Apps 侧栏）。
@@ -96,9 +109,7 @@ npm run verify:server
 
 - 面板只在 Antigravity App 里显示；Gemini 网页端和 agy CLI 没有 MCP Apps 面板。
 - 需要人工在 **Customizations > Installed** 里信任并重启应用；命令和 zip 都不会替你点这一下。
-- 本机 Antigravity 2.36.0.0 的实际对话闭环和 ADAPTER_INTERFACE 8.1 重载未验证；发送保真度按
-  `context-only` 报告。真实模型与桌面交互的待测项见 [宿主文档](docs/hosts/antigravity.md)，不要把
-  「待测/未验证」当成已通过。
+- 发送保真度按 `context-only` 报告；完整宿主能力矩阵、实现差异与验收记录见 [Antigravity 宿主文档](docs/hosts/antigravity.md)。
 - 按对话分稿依赖宿主提供 `antigravity.google/conversation_id`；CLI 和测试没有这个字段时退回 `default` 稿库。
 
 ## 仓库结构
