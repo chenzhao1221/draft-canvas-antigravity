@@ -1,3 +1,5 @@
+> **【迁移公告 / MIGRATED】本仓库已归档，源码与后续维护已合并至主仓：https://github.com/chenzhao1221/draft-canvas/tree/main/packages/antigravity**
+
 # Draft Canvas for Antigravity
 
 Draft Canvas 是 Google Antigravity 桌面端的写稿侧栏。让 AI 发布全文，在侧栏直接手改或选中一段加改写要求，再把改动发回同一对话。AI 用同一个稿件 ID 发布全文时，面板会增加一版，可以翻页、对比和逐段审阅。
